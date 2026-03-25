@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Get Lost Travel | Find Your Next Adventure</title>
+  <!-- Google Fonts - Inter -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet">
+  <!-- External CSS -->
+  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Third-party CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <div class="logo">
+        <span class="logo-icon">🗺️</span>
+        <span class="logo-text">Get Lost<span class="logo-accent">Travel</span></span>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#experiences">Experiences</a></li>
+        <li><a href="#map">Explore</a></li>
+        <li><a href="#community">Community</a></li>
+      </ul>
+      <button class="nav-cta" id="navCtaBtn">Book Now</button>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION WITH BACKGROUND CAROUSEL -->
+  <section class="hero" id="home">
+    <div class="hero-slider" id="heroSlider">
+      <div class="hero-slide active"
+        style="background-image: url('https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1600&h=900&fit=crop')">
+      </div>
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1600&h=900&fit=crop')">
+      </div>
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1552083375-1447ce886485?w=1600&h=900&fit=crop')">
+      </div>
+      <div class="hero-slide"
+        style="background-image: url('https://images.unsplash.com/photo-1533105079780-92b9be482077?w=1600&h=900&fit=crop')">
+      </div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">EST. 2024</div>
+      <h1>Get <span class="highlight">Lost</span> <br>in the Right Way</h1>
+      <p>Curated adventures for the bold, the curious, and the wanderers who believe the best stories begin off the map.
+      </p>
+      <div class="hero-buttons">
+        <button class="btn-primary" id="heroExploreBtn">Explore Journeys →</button>
+        <button class="btn-secondary">Watch Film</button>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>15K+</span> <span>Travelers</span></div>
+        <div class="stat"><span>85+</span> <span>Countries</span></div>
+        <div class="stat"><span>4.9★</span> <span>Rating</span></div>
+      </div>
+    </div>
+    <button class="hero-arrow hero-arrow-left" id="heroPrevBtn">‹</button>
+    <button class="hero-arrow hero-arrow-right" id="heroNextBtn">›</button>
+    <div class="hero-dots" id="heroDots"></div>
+  </section>
+
+  <!-- EXPERIENCES SECTION with Swiper.js -->
+  <section class="experiences" id="experiences">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">curated for you</span>
+        <h2>Choose Your <span class="highlight">Adventure</span></h2>
+        <p>Hand-picked experiences that transform how you see the world</p>
+      </div>
+    </div>
+    <div class="swiper-container">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="experience-card">
+            <div class="card-image"
+              style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&h=600&fit=crop')">
+            </div>
+            <div class="card-content">
+              <div class="card-location">🇲🇻 Maldives</div>
+              <h3>Island Hopper Paradise</h3>
+              <p>7 days of turquoise lagoons, overwater villas, and underwater dining experiences.</p>
+              <div class="card-meta">
+                <span class="meta-badge">🌊 5 islands</span>
+                <span class="meta-badge">⭐ 4.9</span>
+              </div>
+              <button class="card-btn">View Details →</button>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="experience-card">
+            <div class="card-image"
+              style="background-image: url('https://images.unsplash.com/photo-1530122037265-a5f1f91d3b99?w=800&h=600&fit=crop')">
+            </div>
+            <div class="card-content">
+              <div class="card-location">🇨🇭 Swiss Alps</div>
+              <h3>Alpine Summit Trek</h3>
+              <p>5 days of breathtaking mountain trails, cozy chalets, and authentic Swiss cuisine.</p>
+              <div class="card-meta">
+                <span class="meta-badge">⛰️ 3 peaks</span>
+                <span class="meta-badge">⭐ 4.8</span>
+              </div>
+              <button class="card-btn">View Details →</button>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="experience-card">
+            <div class="card-image"
+              style="background-image: url('https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&h=600&fit=crop')">
+            </div>
+            <div class="card-content">
+              <div class="card-location">🇯🇵 Tokyo</div>
+              <h3>Neon Nights & Ancient Temples</h3>
+              <p>6 days exploring the perfect blend of futuristic cityscapes and timeless traditions.</p>
+              <div class="card-meta">
+                <span class="meta-badge">🏯 10+ sites</span>
+                <span class="meta-badge">⭐ 4.9</span>
+              </div>
+              <button class="card-btn">View Details →</button>
+            </div>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="experience-card">
+            <div class="card-image"
+              style="background-image: url('https://images.unsplash.com/photo-1516426122078-c23e76319801?w=800&h=600&fit=crop')">
+            </div>
+            <div class="card-content">
+              <div class="card-location">🇰🇪 Kenya</div>
+              <h3>Safari of a Lifetime</h3>
+              <p>4 days witnessing the Big Five and experiencing Maasai culture up close.</p>
+              <div class="card-meta">
+                <span class="meta-badge">🦁 4 parks</span>
+                <span class="meta-badge">⭐ 5.0</span>
+              </div>
+              <button class="card-btn">View Details →</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INTERACTIVE MAP SECTION with Leaflet.js -->
+  <section class="map-section" id="map">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">wander with purpose</span>
+        <h2>Where Will You <span class="highlight">Get Lost</span> Next?</h2>
+        <p>Pin your dreams on our interactive map.</p>
+      </div>
+    </div>
+    <div id="travelMap"></div>
+    <div class="map-footer">
+    </div>
+  </section>
+
+  <!-- COMMUNITY GALLERY with PhotoSwipe.js -->
+  <section class="community" id="community">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">#GetLostTravel</span>
+        <h2>Community <span class="highlight">Moments</span></h2>
+        <p>Real adventures from real travelers who chose to get lost</p>
+      </div>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </section>
+
+  <!-- STATS COUNTER with CountUp.js -->
+  <section class="stats-counter">
+    <div class="container stats-wrapper">
+      <div class="stat-item">
+        <div class="stat-icon">🌍</div>
+        <div class="stat-number" id="statDestinations">0</div>
+        <div class="stat-label">Destinations</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">✈️</div>
+        <div class="stat-number" id="statTrips">0</div>
+        <div class="stat-label">Trips Booked</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">👥</div>
+        <div class="stat-number" id="statTravelersCount">0</div>
+        <div class="stat-label">Happy Travelers</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-icon">⭐</div>
+        <div class="stat-number" id="statRating">0</div>
+        <div class="stat-label">5-Star Reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER + TESTIMONIAL -->
+  <section class="newsletter">
+    <div class="container newsletter-content">
+      <div class="newsletter-text">
+        <h2>Don't Get Lost <span class="highlight">Alone</span></h2>
+        <p>Join 15,000+ adventurers getting exclusive travel guides, hidden gems, and early access to new experiences.
+        </p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Your email address" id="emailInput" required>
+          <button type="submit" class="btn-primary">Subscribe →</button>
+        </form>
+        <p class="form-message" id="formMessage"></p>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-quote">"</div>
+        <p class="testimonial-text">Best decision ever! Get Lost Travel turned my ordinary vacation into an
+          extraordinary journey. Their local guides know the hidden spots you'd never find alone.</p>
+        <div class="testimonial-author">
+          <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+          <div>
+            <strong>Sarah Johnson</strong>
+            <span>Bali Explorer, 2024</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-content">
+      <div class="footer-brand">
+        <div class="logo">
+          <span class="logo-icon">🗺️</span>
+          <span class="logo-text">Get Lost<span class="logo-accent">Travel</span></span>
+        </div>
+        <p>Adventure awaits beyond the guidebook. Let curiosity be your compass.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#">Destinations</a></li>
+            <li><a href="#">Experiences</a></li>
+            <li><a href="#">Travel Guides</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Press</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Support</h4>
+          <ul>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">FAQs</a></li>
+            <li><a href="#">Travel Insurance</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Get Lost Travel — Embrace the unknown. All rights reserved.</p>
+        <p class="lib-credit">Powered by Swiper.js, Leaflet, PhotoSwipe & CountUp.js</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JavaScript Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.4/photoswipe.esm.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/photoswipe/5.4.4/photoswipe-lightbox.esm.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/countup.js/2.8.0/countUp.umd.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+
+</html>
